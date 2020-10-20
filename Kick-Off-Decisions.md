@@ -6,6 +6,7 @@ Items to Discuss:
   - CubeSphere update
 * Thoughts on overall architecture
   - Go over GITM outline
+    - https://docs.google.com/document/d/1OwP8PThDO_zgZ4WW3GmC4XGNN7UeLiJi7w3lv1LbJVU
   - States vs grid on top level?
   - We discussed having a python script as the "driver", but this seems really complicated... C/C++ seems "better".
   - Philosophy of simple vs efficient vs software engineered (learning curves?)
