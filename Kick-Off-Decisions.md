@@ -35,6 +35,8 @@ Items to Discuss:
 * Github
   - Should I start committing? Should we make some sort of branch now? Is it too early?
   - Resources for learning git?
+    - https://www.linkedin.com/learning/git-essential-training-the-basics/
+    - http://rogerdudler.github.io/git-guide/
   - Philosophy of branching vs main trunk vs whatever?
   - what should we do there besides code development?  Everything?
   - Do we need a website with a domain and everything?
