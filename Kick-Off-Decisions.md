@@ -19,30 +19,26 @@ Items to Discuss:
   - Chemistry through changeable file
 * How DART works normally and how we should do things differently
 * Uncertainty quantification - how should we do this vs what we planned
-*   - Rates in input files with uncertainties (good idea? which rates?)
-*   - Driver uncertainties
-* 1. 9. Resources for intro material (coding and unix and such)
-* 1. 10. More advance resources (what would these look like?)
-* 1. 11. Planning for a school in 2021. Probably have to start seriously thinking about this now.
-* 1. 12. Argue
-* 1. 13. Should we collaborate with other groups?
-* 1.   - NOAA (small-scale ionosphere) and MIT (rewrite entire code in Julia) teams
-* 1.   - Invite other groups to give presentations?
-* 1.   - Team up on school?
-* 1.   - Best way to not reproduce efforts?
-* 1. 14. Who wants to do what? Practical vs optimistic commitments.
-* 1. 15. Timeline - practical vs optimistic.
-* 1. 16. Argue
-* 1. 17. Github
-* 1.   - Should I start committing? Should we make some sort of branch now? Is it too early?
-* 1.   - Resources for learning git?
-* 1.   - Philosophy of branching vs main trunk vs whatever?
-* 1.   - what should we do there besides code development?  Everything?
-* 1.   - Do we need a website with a domain and everything?
-* 1. 18. Argue
-* 1. 19. When do we involve the larger community?
-* 1.   - If so, just a CEDAR announcement? Targeted invitations?
-* 1. 20. Argue more
+  - Rates in input files with uncertainties (good idea? which rates?)
+  - Driver uncertainties
+* Resources for intro material (coding and unix and such)
+* More advance resources (what would these look like?)
+* Planning for a school in 2021. Probably have to start seriously thinking about this now.
+* Should we collaborate with other groups?
+  - NOAA (small-scale ionosphere) and MIT (rewrite entire code in Julia) teams
+  - Invite other groups to give presentations?
+  - Team up on school?
+  - Best way to not reproduce efforts?
+* Who wants to do what? Practical vs optimistic commitments.
+* Timeline - practical vs optimistic.
+* Github
+  - Should I start committing? Should we make some sort of branch now? Is it too early?
+  - Resources for learning git?
+  - Philosophy of branching vs main trunk vs whatever?
+  - what should we do there besides code development?  Everything?
+  - Do we need a website with a domain and everything?
+* When do we involve the larger community?
+  - If so, just a CEDAR announcement? Targeted invitations?
 
 Meeting Times:
 
