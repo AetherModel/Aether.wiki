@@ -37,6 +37,8 @@ Items to Discuss:
   - Resources for learning git?
     - https://www.linkedin.com/learning/git-essential-training-the-basics/
     - http://rogerdudler.github.io/git-guide/
+    - https://www.youtube.com/watch?v=1WVuRC0VhuI&feature=youtu.be
+    - https://github.com/qalshidi/programming-practices-for-scientists
   - Philosophy of branching vs main trunk vs whatever?
   - what should we do there besides code development?  Everything?
   - Do we need a website with a domain and everything?
