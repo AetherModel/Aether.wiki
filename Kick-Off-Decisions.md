@@ -4,6 +4,10 @@ Items to Discuss:
   - Planets
   - Classes
   - CubeSphere update
+* Style stuff:
+  - https://developers.google.com/style
+  - https://google.github.io/styleguide/cppguide.html
+  - use the cpplinter!
 * Thoughts on overall architecture
   - Go over GITM outline
     - https://docs.google.com/document/d/1OwP8PThDO_zgZ4WW3GmC4XGNN7UeLiJi7w3lv1LbJVU
